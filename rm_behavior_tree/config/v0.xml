@@ -30,7 +30,7 @@
                         spin_period="5.0"
                         topic_name="/cmd_vel_wz"/>
               <SendSpin name="SpinFar"
-                        is_spin="true"
+                        is_spin="false"
                         spin_velocity="0.0"
                         spin_amplitude="0.0"
                         spin_period="0.0"

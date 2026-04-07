@@ -1,0 +1,33 @@
+[INFO] [launch]: All log files can be found below /home/jetson/.ros/log/2026-04-03-09-26-38-039055-ubuntu-16482
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rm_behavior_tree-1]: process started with pid [16483]
+[rm_behavior_tree-1] [INFO] [1775179598.147568612] [rm_behavior_tree]: Load bt_xml: [1;42m /home/jetson/Desktop/shaobing/26Decision/install/rm_behavior_tree/share/rm_behavior_tree/config/v1.xml [0m
+[rm_behavior_tree-1] [INFO] [1775179598.273904283] [update_msg]: Node [SubGameStatus] created Subscriber to topic [/feedback_game_progress]
+[rm_behavior_tree-1] [INFO] [1775179598.275605234] [update_msg]: Node [SubRobotStatus] created Subscriber to topic [/feedback_robot_hp]
+[rm_behavior_tree-1] [ERROR] [1775179598.790638637] [send_goal]: Supply: Action server with name '/navigate_to_pose' is not reachable.
+[rm_behavior_tree-1] [ERROR] [1775179599.291371118] [send_goal]: Attack: Action server with name '/navigate_to_pose' is not reachable.
+[rm_behavior_tree-1] [ERROR] [1775179599.791816967] [send_goal]: Center: Action server with name '/navigate_to_pose' is not reachable.
+[rm_behavior_tree-1] [ERROR] [1775179600.292391700] [send_goal]: Center: Action server with name '/navigate_to_pose' is not reachable.
+[rm_behavior_tree-1] [ERROR] [1775179600.792827021] [send_goal]: Center: Action server with name '/navigate_to_pose' is not reachable.
+[rm_behavior_tree-1] [WARN] [1775179601.303579744] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179601.809715093] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179602.314355508] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179602.818423647] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179603.323056894] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179603.826651879] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179604.330053397] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179604.833522029] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179605.337955027] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179605.841876014] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179606.346120794] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179606.849803029] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179607.353474991] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179607.857286142] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179608.360923669] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[rm_behavior_tree-1] [WARN] [1775179608.864522631] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [rm_behavior_tree-1]: sending signal 'SIGINT' to process[rm_behavior_tree-1]
+[rm_behavior_tree-1] [INFO] [1775179609.008751783] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rm_behavior_tree-1] [INFO] [1775179609.010959464] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rm_behavior_tree-1] [WARN] [1775179609.016186046] [rm_behavior_tree]: Failed to transform base_link to map: "map" passed to lookupTransform argument target_frame does not exist. 
+[INFO] [rm_behavior_tree-1]: process has finished cleanly [pid 16483]

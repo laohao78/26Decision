@@ -22,15 +22,15 @@
               <IsNearGoal name="CheckNearCenter"
                           current_location="{current_location}"
                           goal_pose="5.0;-3.0;0;0;0;0;1"
-                          distance_threshold="2.0"/>
+                          distance_threshold="4.0"/>
               <SendSpin name="SpinNear"
                         is_spin="true"
-                        spin_velocity="4.0"
+                        spin_velocity="4.5"
                         spin_amplitude="0.5"
                         spin_period="5.0"
                         topic_name="/cmd_vel_wz"/>
               <SendSpin name="SpinFar"
-                        is_spin="true"
+                        is_spin="false"
                         spin_velocity="0.0"
                         spin_amplitude="0.0"
                         spin_period="0.0"
@@ -41,7 +41,7 @@
           <WhileDoElse>
             <IsRetreat name="NeedRetreat"
                        message="{feedback_robot_hp}"
-                       hp_threshold_retreat="110"
+                       hp_threshold_retreat="150"
                        hp_threshold_recover="400"/>
 
             <SendGoal name="Supply"
